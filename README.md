@@ -1,7 +1,8 @@
 # Black Friday Deal Finder 2026
 
-[![Built by thelxy535 for a make.fun bounty](https://img.shields.io/badge/make.fun-bounty%20entry-orange)](https://make.fun/bounty/black-friday-deal-finder-01)
-[![Entry](https://img.shields.io/badge/entry-thelxy535%2Fmakefun--black--friday--deal--finder--01-blue)](https://make.fun/bounty/black-friday-deal-finder-01/black-friday-deal-finder-01/thelxy535/makefun-black-friday-deal-finder-01)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/thelxy535/makefun-black-friday-deal-finder-01/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/thelxy535/makefun-black-friday-deal-finder-01/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 A finder for this year's Black Friday deals: real offers read from published roundups that name the store and the price, checked on Friday 27 November 2026, each with the usual price, the discount worked out from the two prices, and an honest verdict — including the small cuts and the same product compared across stores. Search and filter by category, store, discount and price.
